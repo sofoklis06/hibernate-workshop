@@ -35,4 +35,14 @@ public class News {
     public void setContent(String content) {
         this.content = content;
     }
+    @Column(nullable = false)
+private boolean published = false;
+
+public boolean isPublished() {
+    return published;
+}
+
+public void setPublished(boolean published) {
+    this.published = published;
+}
 }
